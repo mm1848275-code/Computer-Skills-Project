@@ -1,0 +1,47 @@
+body { backgrround-color: #f4f4f4;
+color: #222;
+font-family: Arial, sans-serif;
+margin: 0;
+padding: 0;}
+
+.nav-bar { background-color: #002347; /* كحلي */
+padding: 20px;
+text-align: center;}
+
+.nav-bar a { color: #ffcc00; /* ذهبي */
+ margin: 0 15px;
+text-decoration: none;
+font-weight: bold; }
+
+.main-box { width: 80%;
+margin: 30px auto;
+background-color: white;
+padding: 25px;
+border: 1px solid #002347;}
+
+table { width: 100%;
+border-collapse: collapse;}
+
+th, td {border: 1px solid #002347;
+padding: 10px;
+text-align: right;}
+
+.login-area {width: 320px;
+margin: auto;
+padding: 20px;
+border: 1px solid #002347;}
+
+input { width: 90%;
+padding: 10px;
+margin-bottom: 10px;}
+
+.btn-submit { background-color: #002347;
+color: #ffcc00;
+border: none;
+padding: 10px;
+width: 100%; }
+
+footer { text-align: center;
+padding: 20px;
+background-color: #002347;
+color: white;}
